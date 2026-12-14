@@ -1,81 +1,77 @@
+<h1 align="center">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=2F81F7&center=true&vCenter=true&random=false&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Joseph+Kitheka;Front-End+React+Developer;Content+Creator+%26+Educator" alt="Typing SVG" /></a>
+</h1>
 
----
-
-<h1 align="center">Hi 👋, I'm Joseph Kitheka</h1>
-<h3 align="center">A Passionate Front-End Developer from Kenya</h3>
-
----
-
-### 🚀 About Me
-I'm Joseph Kitheka, and I wield React, Node.js, and GraphQL like digital paintbrushes to craft front-end experiences that delight users and back-end architectures that hum efficiently. My passion extends beyond personal projects—I'm deeply committed to empowering others to embark on their own coding journeys. Through my [YouTube channel](https://www.youtube.com/@Learnwithjoseph), with over 400+ subscribers and 30,732+ video views, I create engaging tutorials, tips, and demos that demystify complex concepts and ignite excitement for web development.
-
-### 🔭 Currently Working On
-- Building a **SaaS Ideas** that showcases my skills, projects, and contributions.
-
-### 🌱 Always Learning
-- Expanding my knowledge in **React**, **Next.js**, and exploring new frameworks like **Vue.js**.
-
-### 👯 Open to Collaboration
-- Eager to collaborate on **Front-End Development** projects that push the boundaries of innovation.
-
-### 🤝 Seeking Help With
-- **Front-End Development** challenges and staying updated with the latest best practices.
-
-### 👨‍💻 My Projects
-- Explore my work and contributions on [flutterhub.online](https://flutterhub.online).
-
-### 📝 Writing & Sharing
-- I regularly share insights, tutorials, and experiences on [Medium](https://medium.com/@learnwithjoseph).
-
-### 💬 Areas of Expertise
-- Proficient in **React**, **Next.js**, **Redux**, **Vue.js**, **Firebase**, and more.
-
-### 📫 How to Reach Me
-- Email: [flutterhub1.21.0@gmail.com](mailto:flutterhub1.21.0@gmail.com)
-
-### 📄 My Experience
-- [Check out my Resume](https://drive.google.com/file/d/15uZ9tCIj2TzHvLTvceIdAL_HNwSfCHK7/view?usp=sharing) to see my journey and accomplishments.
-
-### ⚡ Fun Fact
-- I love exploring new tech and building something amazing with it, and I’m always excited to learn and teach others along the way!
-
----
-
-### 🌐 Connect With Me:
-<p align="left">
-<a href="https://dev.to/flutter_hub" target="blank"><img align="center" src="https://img.shields.io/badge/DEV.TO-%23000000.svg?style=for-the-badge&logo=dev.to&logoColor=white" alt="flutter_hub" /></a>
-<a href="https://www.linkedin.com/in/joseph-kitheka-4827a01a7/" target="blank"><img align="center" src="https://img.shields.io/badge/LINKEDIN-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" /></a>
-<a href="https://www.facebook.com/jose.josek.5872" target="blank"><img align="center" src="https://img.shields.io/badge/FACEBOOK-%231877F2.svg?style=for-the-badge&logo=facebook&logoColor=white" alt="facebook" /></a>
-<a href="https://flutterhub.hashnode.dev/" target="blank"><img align="center" src="https://img.shields.io/badge/HASHNODE-%232962FF.svg?style=for-the-badge&logo=hashnode&logoColor=white" alt="hashnode" /></a>
-<a href="https://medium.com/@hackthecoding" target="blank"><img align="center" src="https://img.shields.io/badge/MEDIUM-%2312100E.svg?style=for-the-badge&logo=medium&logoColor=white" alt="medium" /></a>
-<a href="https://www.youtube.com/@Learnwithjoseph" target="blank"><img align="center" src="https://img.shields.io/badge/YOUTUBE-%23FF0000.svg?style=for-the-badge&logo=youtube&logoColor=white" alt="youtube" /></a>
-<a href="https://x.com/josehub121" target="blank"><img align="center" src="https://img.shields.io/badge/X-%231DA1F2.svg?style=for-the-badge&logo=x&logoColor=white" alt="twitter" /></a>
+<p align="center">
+  <a href="https://flutterhub.online"><img src="https://img.shields.io/badge/Portfolio-flutterhub.online-2F81F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.youtube.com/@Learnwithjoseph"><img src="https://img.shields.io/badge/YouTube-Learn%20with%20Joseph-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://drive.google.com/file/d/15uZ9tCIj2TzHvLTvceIdAL_HNwSfCHK7/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-View%20PDF-success?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume" /></a>
 </p>
 
 ---
 
-### 💻 Languages and Tools:
-<p align="left">
-<a href="https://reactjs.org/" target="_blank"><img src="https://img.shields.io/badge/REACT-%2361DAFB.svg?style=for-the-badge&logo=react&logoColor=black" alt="React" /></a>
-<a href="https://nextjs.org/" target="_blank"><img src="https://img.shields.io/badge/NEXT.JS-%23000000.svg?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" /></a>
-<a href="https://vuejs.org/" target="_blank"><img src="https://img.shields.io/badge/VUE.JS-%2335495e.svg?style=for-the-badge&logo=vue.js&logoColor=%234FC08D" alt="Vue.js" /></a>
-<a href="https://firebase.google.com/" target="_blank"><img src="https://img.shields.io/badge/FIREBASE-%23FFCA28.svg?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" /></a>
-<a href="https://www.typescriptlang.org/" target="_blank"><img src="https://img.shields.io/badge/TYPESCRIPT-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /></a>
-<a href="https://sass-lang.com" target="_blank"><img src="https://img.shields.io/badge/SASS-%23CC6699.svg?style=for-the-badge&logo=sass&logoColor=white" alt="Sass" /></a>
-<a href="https://tailwindcss.com/" target="_blank"><img src="https://img.shields.io/badge/TAILWINDCSS-%2306B6D4.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="TailwindCSS" /></a>
-<a href="https://www.postgresql.org" target="_blank"><img src="https://img.shields.io/badge/POSTGRESQL-%23336791.svg?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" /></a>
-<a href="https://git-scm.com/" target="_blank"><img src="https://img.shields.io/badge/GIT-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git" /></a>
+### 👨‍💻 About Me
+
+- 🔭 I'm a **Front-End React Developer** with 3+ years of industry experience, based in Mombasa, Kenya
+- 🌱 Deepening my knowledge of **React**, **Next.js**, and **Vue.js**
+- 🎥 I teach web development on [YouTube](https://www.youtube.com/@Learnwithjoseph) — 400+ subscribers and 30,000+ video views
+- 👯 Open to collaborating on **front-end projects** that push the boundaries of innovation
+- 💼 Open to work — [hire me](https://linktr.ee/josephkitheka)
+- ⚡ Fun fact: I love exploring new tech and teaching others along the way
+
+### 🛠 Tech Stack
+
+**Frontend**
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
+
+**Styling**
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![SASS](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
+
+**Backend & Tools**
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+### 🚀 Featured Projects
+
+| Project | Description | Tech |
+| --- | --- | --- |
+| [SaaS AI Build](https://github.com/fhub-1/saas-ai-build) | Full-stack SaaS application with AI features | TypeScript, Next.js |
+| [Social Next 13](https://github.com/fhub-1/social-next-13) | Social platform built on Next.js 13 App Router | TypeScript, Next.js |
+| [Next Starter SaaS](https://github.com/fhub-1/next-starter-saas) | Production-ready SaaS starter template | TypeScript, Next.js |
+| [MyCar](https://github.com/fhub-1/mycar.) | Car showcase and listings website | TypeScript, React |
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=fhub-1&show_icons=true&hide_border=true&bg_color=0D1117&title_color=2F81F7&icon_color=2F81F7&text_color=c9d1d9" alt="GitHub stats" />
+  <img src="https://streak-stats.demolab.com?user=fhub-1&hide_border=true&background=0D1117&ring=2F81F7&fire=E3B341&currStreakLabel=2F81F7&sideLabels=c9d1d9&dates=c9d1d9" alt="GitHub streak" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=fhub-1&show_icons=true&layout=compact&hide_border=true&bg_color=0D1117&title_color=2F81F7&icon_color=2F81F7&text_color=c9d1d9" alt="Top languages" />
 </p>
 
----
-
-### 📊 GitHub Stats:
-<p align="left">
-<img src="https://github-readme-stats.vercel.app/api?username=fhub-1&show_icons=true&theme=radical" alt="fhub-1" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=fhub-1&theme=radical" alt="fhub-1" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=fhub-1&show_icons=true&locale=en&layout=compact&theme=radical" alt="fhub-1" />
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=fhub-1&theme=github_dark&no-frame=true&column=7" alt="Trophies" />
 </p>
 
----
+### 📫 Connect With Me
 
-This version adds more details to your profile, showcasing your journey, skills, and contributions to the tech community. It should help you connect with others who share your interests and potentially lead to exciting collaborations and opportunities.
+<p align="left">
+  <a href="https://www.linkedin.com/in/joseph-kitheka-4827a01a7/" target="blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/josehub121" target="blank"><img align="center" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://medium.com/@hackthecoding" target="blank"><img align="center" src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="https://dev.to/flutter_hub" target="blank"><img align="center" src="https://img.shields.io/badge/DEV-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="dev.to" /></a>
+  <a href="https://flutterhub.hashnode.dev/" target="blank"><img align="center" src="https://img.shields.io/badge/Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white" alt="Hashnode" /></a>
+  <a href="https://www.facebook.com/jose.josek.5872" target="blank"><img align="center" src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="mailto:flutterhub1.21.0@gmail.com" target="blank"><img align="center" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=fhub-1&color=2F81F7&style=flat-square&label=Profile+views" alt="Profile views" />
+</p>
